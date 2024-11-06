@@ -2,7 +2,7 @@ And:
 SELECT * 
 FROM students
 WHERE gpa > 6.0 AND name LIKE 'R%';
-![Uploading 1000046750.jpg…]()
+![1000046750](https://github.com/user-attachments/assets/d46cfdda-3930-4572-be14-a5b546d26bd9)
 
 Or:
 SELECT * 
